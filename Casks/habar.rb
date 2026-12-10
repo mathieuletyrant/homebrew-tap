@@ -1,6 +1,6 @@
 cask "habar" do
-  version "1.1.8"
-  sha256 "a297b244d6fe1b36e7cf4395959d1c4308637958c94ac59d8513b313882a9040"
+  version "1.1.9"
+  sha256 "826db773689fa9de8d101112374670587e872ebbfc117a8818c32d54c052f363"
 
   url "https://github.com/mathieuletyrant/habar/releases/download/v#{version}/HABar.zip"
   name "HABar"
