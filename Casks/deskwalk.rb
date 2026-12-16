@@ -1,6 +1,6 @@
 cask "deskwalk" do
-  version "1.1.0"
-  sha256 "52cb4fe3723a8b38756382aadaa88aa595d3e5c0ee5fb9bd2de365765d9b0139"
+  version "1.2.0"
+  sha256 "6c69af978524bdae04b64c6c7b2f5e2f669b6d7c772c7d9033de589de4d0ba04"
 
   url "https://github.com/mathieuletyrant/deskwalk-app/releases/download/v#{version}/Deskwalk.zip"
   name "Deskwalk"
